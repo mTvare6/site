@@ -150,11 +150,6 @@ a:focus-visible {
   gap: 0.3rem 0.85rem;
 }
 
-.nav-secondary {
-  display: flex;
-  gap: inherit;
-}
-
 .nav a,
 .nav a:visited {
   padding: 0;
